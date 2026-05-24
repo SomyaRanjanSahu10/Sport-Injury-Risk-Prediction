@@ -1,0 +1,24 @@
+project:
+  name: Sports Injury Risk Prediction System
+  random_state: 42
+
+paths:
+  raw_data: data/raw/player_injury_data.csv
+  processed_data: data/processed/processed_player_injury_data.csv
+  model_dir: outputs/models
+  figure_dir: outputs/figures
+  log_file: logs/sports_injury.log
+
+data:
+  generate_if_missing: true
+  sample_rows: 1200
+  target: injury_next_30_days
+  id_column: player_id
+
+model:
+  test_size: 0.2
+  cv_folds: 5
+  scoring: f1
+  risk_thresholds:
+    low: 0.33
+    medium: 0.66

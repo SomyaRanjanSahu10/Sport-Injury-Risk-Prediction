@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+logs/*.log
+outputs/models/*.joblib
+outputs/models/metrics.json
+outputs/figures/*.png
+outputs/figures/*.html
+outputs/figures/*.csv
+data/raw/*.csv
+data/processed/*.csv
